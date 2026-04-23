@@ -1,0 +1,8 @@
+C:\Users\chris\source\repos\Santos_IT201NS_LabExam2_Midterm\Example4_Lesson2\bin\Debug\Example4_Lesson2.exe
+C:\Users\chris\source\repos\Santos_IT201NS_LabExam2_Midterm\Example4_Lesson2\bin\Debug\Example4_Lesson2.pdb
+C:\Users\chris\source\repos\Santos_IT201NS_LabExam2_Midterm\Example4_Lesson2\obj\Debug\Example4_Lesson2.csproj.AssemblyReference.cache
+C:\Users\chris\source\repos\Santos_IT201NS_LabExam2_Midterm\Example4_Lesson2\obj\Debug\Example4_Lesson2.Lesson2_Example4.resources
+C:\Users\chris\source\repos\Santos_IT201NS_LabExam2_Midterm\Example4_Lesson2\obj\Debug\Example4_Lesson2.csproj.GenerateResource.cache
+C:\Users\chris\source\repos\Santos_IT201NS_LabExam2_Midterm\Example4_Lesson2\obj\Debug\Example4_Lesson2.csproj.CoreCompileInputs.cache
+C:\Users\chris\source\repos\Santos_IT201NS_LabExam2_Midterm\Example4_Lesson2\obj\Debug\Example4_Lesson2.exe
+C:\Users\chris\source\repos\Santos_IT201NS_LabExam2_Midterm\Example4_Lesson2\obj\Debug\Example4_Lesson2.pdb
